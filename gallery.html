@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Project Gallery | RMS Electric Corporation</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="gallery.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+<style>
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+padding:40px 8%;
+}
+
+.project{
+background:#fff;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,.12);
+transition:.3s;
+}
+
+.project:hover{
+transform:translateY(-8px);
+}
+
+.project img{
+width:100%;
+height:250px;
+object-fit:cover;
+cursor:pointer;
+}
+
+.project h3{
+padding:15px;
+color:#0A2E6D;
+}
+
+.project p{
+padding:0 15px 20px;
+color:#555;
+}
+
+.lightbox{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.9);
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.lightbox img{
+max-width:90%;
+max-height:90%;
+border-radius:10px;
+}
+
+.close{
+position:absolute;
+top:20px;
+right:40px;
+font-size:40px;
+color:white;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h2>RMS Electric Corporation</h2>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Our Project Gallery</h1>
+
+<p>
+Real EV Charger Installations & Industrial Electrical Projects
+</p>
+
+</div>
+
+</section>
+
+
+<div class="filter-buttons">
+
+<button class="filter-btn active" data-filter="all">
+All Projects
+</button>
+
+<button class="filter-btn" data-filter="ev">
+EV Chargers
+</button>
+
+<button class="filter-btn" data-filter="panel">
+HT/LT Panels
+</button>
+
+<button class="filter-btn" data-filter="industrial">
+Industrial
+</button>
+
+</div>
+
+
+
+<div class="gallery">
+
+
+
+<div class="project ev">
+<img src="images/ev1.jpeg" onclick="openImage(this.src)">
+<h3>EV Charger Installation</h3>
+<p>Professional residential EV charger installation.</p>
+</div>
+
+<div class="project ev">
+<img src="images/ev2.jpeg" onclick="openImage(this.src)">
+<h3>Tata EV Charger</h3>
+<p>Safe and reliable charger installation.</p>
+</div>
+
+<div class="project ev">
+<img src="images/ev3.jpeg" onclick="openImage(this.src)">
+<h3>Weatherproof Charger</h3>
+<p>Outdoor charging solution.</p>
+</div>
+
+<div class="project ev">
+<img src="images/ev4.jpeg" onclick="openImage(this.src)">
+<h3>Commercial Charger</h3>
+<p>Commercial EV charging project.</p>
+</div>
+
+<div class="project ev">
+<img src="images/ev5.jpeg" onclick="openImage(this.src)">
+<h3>Apartment Installation</h3>
+<p>Neat conduit and cable management.</p>
+</div>
+
+<div class="project panel">
+<img src="images/panel1.jpeg" onclick="openImage(this.src)">
+<h3>HT/LT Panel</h3>
+<p>Industrial control panel installation.</p>
+</div>
+
+<div class="project panel">
+<img src="images/panel2.jpeg" onclick="openImage(this.src)">
+<h3>Meter Panel</h3>
+<p>Professional electrical distribution.</p>
+</div>
+
+<div class="project panel">
+<img src="images/panel3.jpeg" onclick="openImage(this.src)">
+<h3>Industrial Panel</h3>
+<p>Power distribution system.</p>
+</div>
+
+<div class="project panel">
+<img src="images/panel4.jpeg" onclick="openImage(this.src)">
+<h3>Switch Gear Panel</h3>
+<p>Industrial electrical project.</p>
+</div>
+
+<div class="project panel">
+<img src="images/panel5.jpeg" onclick="openImage(this.src)">
+<h3>Electrical Control Panel</h3>
+<p>Quality workmanship by RMS Electric Corporation.</p>
+</div>
+
+
+<div class="project industrial">
+<img src="images/panel5.jpeg" onclick="openImage(this.src)">
+<h3>Industrial Electrical Work</h3>
+
+
+</div>
+
+
+
+
+
+</div>
+
+<div class="lightbox" id="lightbox">
+
+<span class="close" onclick="closeImage()">&times;</span>
+
+<img id="preview">
+
+</div>
+
+<footer>
+
+<h3>RMS Electric Corporation</h3>
+
+<p>📍 Vadodara, Gujarat - 390018</p>
+
+<p>📞 +91 7567585960</p>
+
+<p>✉ rmselectriccorporation1@gmail.com</p>
+
+</footer>
+
+<a href="https://wa.me/917567585960" class="whatsapp">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+<script>
+
+function openImage(src){
+
+document.getElementById("lightbox").style.display="flex";
+
+document.getElementById("preview").src=src;
+
+}
+
+function closeImage(){
+
+document.getElementById("lightbox").style.display="none";
+
+}
+
+</script>
+
+
+<script src="gallery-filter.js"></script>
+
+</body>
+
+</html>

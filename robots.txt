@@ -1,0 +1,17 @@
+# ============================================
+# robots.txt
+# RMS Electric Corporation
+# https://rmselectriccorporation.in
+# ============================================
+
+User-agent: *
+Allow: /
+
+# Block system folders (if they exist)
+Disallow: /cgi-bin/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /tmp/
+
+# Sitemap
+Sitemap: https://rmselectriccorporation.in/sitemap.xml
