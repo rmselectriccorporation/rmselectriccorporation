@@ -54,7 +54,7 @@ nav a:hover{
 /* HERO */
 
 .hero{
-    height:90vh;
+    height:30vh;
     background:linear-gradient(rgba(0,40,90,.75),rgba(0,40,90,.75)),
     url("images/hero.jpg");
     background-size:cover;
@@ -374,7 +374,7 @@ font-size:32px;
 
 .hero-slider{
 position:relative;
-height:90vh;
+height:30vh;
 overflow:hidden;
 }
 
