@@ -56,10 +56,12 @@ transition:.4s;
 .logo img {
     height: 50px;
     width: auto;
+    object-fit: contain;
 }
 
 .logo h2 {
     margin: 0;
-    text-align: center;
-    font-size: 22px;
+    padding: 0;
+    line-height: 1.2;
+    text-align: left;
 }
