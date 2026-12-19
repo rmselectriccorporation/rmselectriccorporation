@@ -45,3 +45,21 @@ background:#00AEEF;
 transition:.4s;
 
 }
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+}
+
+.logo h2 {
+    margin: 0;
+    text-align: center;
+    font-size: 22px;
+}
